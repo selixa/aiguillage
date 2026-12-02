@@ -49,7 +49,10 @@ public enum Chrome {
 extension Chrome {
     /// Allowed extension IDs: the unpacked build (fixed by the manifest `key`) and, once published,
     /// the ID assigned by the Chrome Web Store. Add the store ID here after the first upload.
-    public static let extensionIDs = ["ganopcbcbbpioajbcdngdenmgghocjoc"]
+    public static let extensionIDs = [
+        "ganopcbcbbpioajbcdngdenmgghocjoc",  // unpacked build
+        "homopjnnngpcphnkljcjnnpokmokdjim",  // Chrome Web Store
+    ]
     public static let hostName = "app.aiguillage.host"
 
     static var nativeHostsDir: URL {

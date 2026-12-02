@@ -5,8 +5,8 @@ Everything to paste into the developer dashboard. Visuals are in this folder.
 ## Package
 
 `scripts/package-extension.sh` builds `build/aiguillage-extension.zip` (the dev-only `key` is
-removed). After the first upload, add the extension ID assigned by the store to
-`Chrome.extensionIDs` in `Sources/AiguillageCore/Chrome.swift` and rebuild the app, otherwise
+removed). The store ID (`homopjnnngpcphnkljcjnnpokmokdjim`) is already in
+`Chrome.extensionIDs` (`Sources/AiguillageCore/Chrome.swift`); the app must be rebuilt with it, otherwise
 the native host refuses the store version.
 
 ## Store listing
