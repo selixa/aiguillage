@@ -8,6 +8,7 @@ rm -rf $APP && mkdir -p $APP/Contents/MacOS
 cp .build/release/Aiguillage .build/release/AiguillageHost $APP/Contents/MacOS/
 mkdir -p $APP/Contents/Resources && cp -R extension $APP/Contents/Resources/extension
 cp Resources/Info.plist $APP/Contents/
+cp Resources/AppIcon.icns $APP/Contents/Resources/
 cp -R Resources/en.lproj Resources/fr.lproj $APP/Contents/Resources/
 codesign --force --sign - $APP
 echo "OK → $APP"

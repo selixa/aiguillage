@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2B3A8C"/>
+      <stop offset="1" stop-color="#0F1B4D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <!-- diverging track (drawn first so the main track stays continuous) -->
+  <path d="M396 680 C396 540 628 590 628 440 V300" stroke="#FF9F43" stroke-width="84" stroke-linecap="round" fill="none"/>
+  <!-- straight track -->
+  <path d="M396 840 V300" stroke="#FFFFFF" stroke-width="84" stroke-linecap="round" fill="none"/>
+  <!-- sleepers -->
+  <g stroke="#FFFFFF" stroke-opacity=".28" stroke-width="22" stroke-linecap="round">
+    <path d="M326 780 H466"/><path d="M326 700 H466"/>
+  </g>
+  <!-- destinations -->
+  <circle cx="396" cy="232" r="62" fill="#FFFFFF"/>
+  <circle cx="628" cy="232" r="62" fill="#FF9F43"/>
+  <circle cx="396" cy="232" r="24" fill="#2B3A8C"/>
+  <circle cx="628" cy="232" r="24" fill="#0F1B4D"/>
+</svg>

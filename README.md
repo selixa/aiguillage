@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="128" alt="Aiguillage logo"></p>
+
 # Aiguillage
 
 Send every link to the right Chrome profile.
@@ -52,7 +54,8 @@ The app and extension are available in English and French.
 | `Sources/Aiguillage` | Menu bar app (SwiftUI) |
 | `Sources/AiguillageHost` | Native Messaging host used by the extension |
 | `extension/` | Chrome extension (Manifest V3) |
-| `Resources/` | `Info.plist` and app translations |
+| `Resources/` | `Info.plist`, app icon and translations |
+| `assets/` | Logo (`logo.svg`) and `make-icons.sh` to regenerate every icon |
 
 ## Notes
 
