@@ -7,7 +7,6 @@
   "permissions": [
     "nativeMessaging",
     "webNavigation",
-    "tabs",
     "storage",
     "identity",
     "identity.email"

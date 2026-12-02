@@ -47,7 +47,9 @@ public enum Chrome {
 
 // MARK: - Bridge with the extension (Native Messaging)
 extension Chrome {
-    public static let extensionID = "ganopcbcbbpioajbcdngdenmgghocjoc"
+    /// Allowed extension IDs: the unpacked build (fixed by the manifest `key`) and, once published,
+    /// the ID assigned by the Chrome Web Store. Add the store ID here after the first upload.
+    public static let extensionIDs = ["ganopcbcbbpioajbcdngdenmgghocjoc"]
     public static let hostName = "app.aiguillage.host"
 
     static var nativeHostsDir: URL {
@@ -62,7 +64,7 @@ extension Chrome {
             "description": "Aiguillage",
             "path": hostPath,
             "type": "stdio",
-            "allowed_origins": ["chrome-extension://\(extensionID)/"],
+            "allowed_origins": extensionIDs.map { "chrome-extension://\($0)/" },
         ]
         do {
             try FileManager.default.createDirectory(at: nativeHostsDir, withIntermediateDirectories: true)
