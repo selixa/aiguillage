@@ -1,0 +1,36 @@
+{
+  "extName": {
+    "message": "Aiguillage"
+  },
+  "extDescription": {
+    "message": "Ouvre les liens dans le profil Chrome défini par tes règles Aiguillage."
+  },
+  "optTitle": {
+    "message": "Profil Chrome de cette fenêtre"
+  },
+  "optAuto": {
+    "message": "Automatique ($1)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optAutoNone": {
+    "message": "Automatique (non détecté)"
+  },
+  "optSaved": {
+    "message": "Enregistré."
+  },
+  "optPick": {
+    "message": "Profil non détecté : choisis-le ci-dessus."
+  },
+  "optNoBridge": {
+    "message": "Pont Aiguillage injoignable : lance l'app Aiguillage. ($1)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  }
+}

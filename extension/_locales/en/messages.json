@@ -1,0 +1,36 @@
+{
+  "extName": {
+    "message": "Aiguillage"
+  },
+  "extDescription": {
+    "message": "Open links in the Chrome profile set by your Aiguillage rules."
+  },
+  "optTitle": {
+    "message": "Chrome profile of this window"
+  },
+  "optAuto": {
+    "message": "Automatic ($1)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  },
+  "optAutoNone": {
+    "message": "Automatic (not detected)"
+  },
+  "optSaved": {
+    "message": "Saved."
+  },
+  "optPick": {
+    "message": "Profile not detected: pick it above."
+  },
+  "optNoBridge": {
+    "message": "Aiguillage bridge unreachable: launch the Aiguillage app. ($1)",
+    "placeholders": {
+      "1": {
+        "content": "$1"
+      }
+    }
+  }
+}

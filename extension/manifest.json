@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "version": "0.1.0",
+  "description": "__MSG_extDescription__",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArI/1mvzZsy7UIHmbHLyH4KHeq0eL9FVEJkyrqO849auOTUOaGSVDzzWhXlcTr07XY/edY7Axx0WRZwHOD86swBMp/lgn/sZ3NXUtbhFF2IPzFt1/1WkalWQbKVFCFpyxmVMY+ZM1uEzZm5KEIO11eFMmZllyjhFPk3Hk7xlD0UcG7KjdOeWdS1AASWgIHG/5UVlFvEsxsHe7eNcsLqEaE7VpYM1UwigVBBNbFyZeNLmADrKuLeWYXORA1fFKrVekZpHlmBvKImPIZ6c6TDnnXIVW+UvrzMcdlO+mA7K4PGFR7oTdoi3PgnmiCM4AD4KrGdLJcU0A0ApaAUniz54PqwIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "webNavigation",
+    "tabs",
+    "storage",
+    "identity",
+    "identity.email"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "default_locale": "en"
+}
